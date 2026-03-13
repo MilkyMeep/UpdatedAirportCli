@@ -1,0 +1,9 @@
+com\example\airportcli\model\City.class
+com\example\airportcli\model\Passenger.class
+com\example\airportcli\service\ApiClient$1.class
+com\example\airportcli\service\ApiClient$2.class
+com\example\airportcli\service\ApiClient.class
+com\example\airportcli\AirportCliApp.class
+com\example\airportcli\service\ApiClient$3.class
+com\example\airportcli\model\Aircraft.class
+com\example\airportcli\model\Airport.class
